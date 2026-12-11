@@ -1,34 +1,29 @@
-# Virus-Antivirus
-Bu proje, temel virüs ve antivirüs mantığını simüle etmek amacıyla geliştirilmiş basit bir C# / .NET masaüstü uygulamasıdır.
-Amaç, zararlı davranışların nasıl tespit edilebileceğini kavramsal olarak göstermektir.# Virus – Antivirus
+# Virus – Antivirus
 
 Bu proje, temel virüs ve antivirüs mantığını simüle etmek amacıyla geliştirilmiş basit bir C# / .NET masaüstü uygulamasıdır.
 Amaç, zararlı davranışların nasıl tespit edilebileceğini kavramsal olarak göstermektir.
 
-🎯 Amaç
+## 🎯 Amaç
 
-Virüs–antivirüs çalışma mantığını öğrenmek
-Dosya ve işlem kontrolü kavram# Virus – Antivirus
-Bu proje, temel virüs ve antivirüs mantığını simüle etmek amacıyla geliştirilmiş basit bir C# / .NET masaüstü uygulamasıdır.
-Amaç, zararlı davranışların nasıl tespit edilebileceğini kavramsal olarak göstermektir.
+- Virüs–antivirüs çalışma mantığını öğrenmek
+- Dosya ve işlem kontrolü kavramlarını anlamak
+- C# ile güvenlik temalı bir masaüstü uygulaması geliştirmek
 
-🎯 Amaç
+## 🧩 Özellikler
 
-Virüs–antivirüs çalışma mantığını öğrenmek
-Dosya ve işlem kontrolü kavramlarını anlamak
-C# ile güvenlik temalı bir masaüstü uygulaması geliştirmek
-🧩 Özellikler
+- Basit tarama mantığı
+- Şüpheli davranış kontrolü
+- Kullanıcıya sonuç bildirimi
 
-Basit tarama mantığı
-Şüpheli davranış kontrolü
-Kullanıcıya sonuç bildirimi
-🛠 Kullanılan Teknolojiler
+## 🛠 Kullanılan Teknolojiler
 
-Dil: C#
-Platform: .NET
-Alan: Yazılım Güvenliği
-📂 Proje Yapısı
+- Dil: C#
+- Platform: .NET
+- Alan: Yazılım Güvenliği
 
+## 📂 Proje Yapısı
+
+```
 Virus-Antivirus
 │
 ├── Properties/
@@ -36,12 +31,15 @@ Virus-Antivirus
 ├── Program.cs
 ├── Virus-Antivirus.sln
 └── README.md
-🚀 Çalıştırma
+```
 
-Repoyu klonlayın:
-Visual Studio ile projeyi açın
-Derleyip çalıştırın
-⚠️ Uyarı
+## 🚀 Çalıştırma
+
+1. Repoyu klonlayın
+2. Visual Studio ile projeyi açın
+3. Derleyip çalıştırın
+
+## ⚠️ Uyarı
 
 Bu proje gerçek bir antivirüs değildir.
-Tamamen eğitim ve öğrenme amaçlıdır.# Virus – Antivirus
+Tamamen eğitim ve öğrenme amaçlıdır.
